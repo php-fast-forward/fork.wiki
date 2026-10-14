@@ -14,9 +14,9 @@ require worker termination or graceful process unwinding.
 
 ## Constants
 
-| Constant          | Visibility | Type                                       | Value                                                                                                                           |
-|-------------------|------------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| `DEFAULT_SIGNALS` | public     | array<int,\FastForward\Fork\Signal\Signal> | [\FastForward\Fork\Signal\Signal::Interrupt, \FastForward\Fork\Signal\Signal::Terminate, \FastForward\Fork\Signal\Signal::Quit] |
+| Constant          | Visibility | Type  | Value                                                                                                                           |
+|-------------------|------------|-------|---------------------------------------------------------------------------------------------------------------------------------|
+| `DEFAULT_SIGNALS` | public     | array | [\FastForward\Fork\Signal\Signal::Interrupt, \FastForward\Fork\Signal\Signal::Terminate, \FastForward\Fork\Signal\Signal::Quit] |
 
 ## Methods
 
